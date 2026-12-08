@@ -1,0 +1,6 @@
+model,random CV ROC-AUC,test ROC-AUC,ROC-AUC gap,random CV relative PR-AUC,test relative PR-AUC,relative PR-AUC gap
+Logistic Regression,0.659,0.759,-0.1,2.44,1.84,0.6
+Random Forest,0.676,0.727,-0.052,3.06,1.69,1.37
+SVM (RBF),0.622,0.578,0.044,2.59,1.36,1.23
+XGBoost,0.687,0.626,0.061,3.41,1.5,1.91
+Stacking,0.618,0.728,-0.11,2.45,1.7,0.75

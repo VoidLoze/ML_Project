@@ -1,0 +1,6 @@
+model,random CV: change in relative PR-AUC,random CV: change in ROC-AUC,test: change in PR-AUC,test: 95% CI,test: change in ROC-AUC
+Logistic Regression,0.558,0.033,0.033,"[0.022, 0.045]",0.011
+Random Forest,0.244,0.007,0.019,"[0.005, 0.034]",0.051
+SVM (RBF),0.631,0.026,-0.132,"[-0.151, -0.111]",-0.134
+XGBoost,0.63,0.025,-0.034,"[-0.050, -0.017]",-0.042
+Stacking,0.479,0.069,0.083,"[0.067, 0.099]",0.076
