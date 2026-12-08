@@ -247,11 +247,26 @@ if page == "Rank one client":
         st.divider()
         st.markdown("### Why this score?")
         st.caption("Bars to the right raise the score, bars to the left lower it (log-odds).")
-        shap.plots.waterfall(st.session_state["last_result"]["explanation"][0], max_display = 10, show = False)
-        fig = plt.gcf()
-        fig.patch.set_facecolor("#0E1512")
-        st.pyplot(fig, clear_figure = True)
-        plt.close()
+        # SHAP defaults to dark tick/label text — force light ink for the dark page.
+        with plt.rc_context({
+            "text.color": "#E7EEE9",
+            "axes.labelcolor": "#E7EEE9",
+            "xtick.color": "#E7EEE9",
+            "ytick.color": "#E7EEE9",
+        }):
+            shap.plots.waterfall(
+                st.session_state["last_result"]["explanation"][0],
+                max_display = 10,
+                show = False,
+            )
+            fig = plt.gcf()
+            ax = plt.gca()
+            fig.patch.set_facecolor("#0E1512")
+            ax.set_facecolor("#0E1512")
+            for artist in list(ax.texts) + list(ax.get_xticklabels()) + list(ax.get_yticklabels()):
+                artist.set_color("#E7EEE9")
+            st.pyplot(fig, clear_figure = True)
+            plt.close()
         st.caption("Score reflects the older 6% subscription rate — use it for ranking, not as an exact probability.")
 
 else:
