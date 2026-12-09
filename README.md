@@ -18,9 +18,9 @@ The data are in date order, so the first 80% of the rows are used for training a
 | `models/*.csv` | Result tables used in the report |
 | `data/bank-additional-full.csv` | UCI Bank Marketing data (semicolon separated) |
 | `data/demo_rows.csv` | 300 real test-period calls for the app's example selector |
-| `notebooks/Pocket_Week2_FeatureEngineering.ipynb` | Week 2: feature summary, engineering, selection, PCA, final Pipeline |
-| `notebooks/Pocket_Week3_Modelling.ipynb` | Week 3: five tuned models, comparison table |
-| `notebooks/Pocket_Week4_Analysis.ipynb` | Week 4: macro experiment, ablation, SHAP, error analysis, export |
+| `notebooks/24_Week2_FeatureEngineering.ipynb` | Week 2: feature summary, engineering, selection, PCA, final Pipeline |
+| `notebooks/24_Week3_Modelling.ipynb` | Week 3: five tuned models, comparison table |
+| `notebooks/24_Week4_Analysis.ipynb` | Week 4: macro experiment, ablation, SHAP, error analysis, export |
 | `figures/` | Plots used in the report and slides |
 | `backup/demo_backup.html` | Static copy of the demo (for the case the live app fails) |
 
@@ -33,6 +33,11 @@ streamlit run app.py
 
 Python 3.12 was used. The notebooks need `requirements-notebooks.txt` and should be run in the order
 Week 2, Week 3, Week 4 (Week 4 reads the file written by Week 3).
+
+## Links
+
+- Repository: https://github.com/VoidLoze/ML_Project
+- Live app: https://mlproject-5ey9ukzfhbpx3q2zeyqeeh.streamlit.app
 
 ## Deploy
 
